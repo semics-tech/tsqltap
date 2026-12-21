@@ -22,6 +22,36 @@ gh api -X GET search/code -f q='"tsqltap" filename:pyproject.toml' --jq .total_c
 
 "PyPI, no-release week" means a 7-day window with no publish in it. Compare only those.
 
+## Week 1: first check (Mon 21 Dec 2026)
+
+Two days after the baseline, so this is a first reading, not a result.
+
+**Numbers**
+
+| Metric                              | Value                                   | vs baseline |
+| ----------------------------------- | --------------------------------------- | ----------- |
+| PyPI, 14 to 20 Dec (no release)     | 142 (27, 29, 27, 41, 15, 2, 1)          | 139         |
+| Released version on PyPI            | **0.1.1** (21 Dec)                      | was 0.1.0   |
+| Stars / forks / watchers            | 0 / 0 / 0                               | no change   |
+| GitHub views, 14 days               | 1 view, 1 unique                        | no change   |
+| Referrers, 14 days                  | none                                    | no change   |
+| Outside issues / PRs                | 0 / 0                                   | no change   |
+
+**Honest read**
+
+- Downloads drop to 2 and 1 at the weekend. That looks like weekday automation, not people. It fits with one repo view in two weeks.
+- Next week's figure will include the 0.1.1 release, so it can't be compared with this one.
+
+**Against the plan**
+
+- T1: the homepage is set and 0.1.1 shipped (#56, #57). `docs/tsqlt-alternative.md` isn't written yet.
+- T2: **Awesome-SQLServer is dropped.** All six outside PRs since March are still open and none has merged, so a seventh would sit there too.
+
+**Next (21 to 27 Dec)**
+
+1. Write `docs/tsqlt-alternative.md`: tSQLt and tap side by side, every snippet run, gaps first.
+2. Check whether Context7 indexes tsqltap, and draft `llms.txt`.
+
 ## Week 0: baseline (Sat 19 Dec 2026)
 
 **Numbers**

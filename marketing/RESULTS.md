@@ -22,6 +22,34 @@ gh api -X GET search/code -f q='"tsqltap" filename:pyproject.toml' --jq .total_c
 
 "PyPI, no-release week" means a 7-day window with no publish in it. Compare only those.
 
+## Week 2: Mon 28 Dec 2026
+
+**Numbers**
+
+| Metric                          | Value                                      | vs week 1                                |
+| ------------------------------- | ------------------------------------------ | ---------------------------------------- |
+| PyPI, 21 to 27 Dec              | 176 (98, 24, 38, 10, 1, 4, 1)              | 142. Release week (0.1.1 on 21 Dec), not comparable |
+| PyPI, 22 to 27 Dec (after release day) | 78 in 6 days                        | Christmas, and weekends still drop to 1 to 4 |
+| Stars / forks / watchers        | 0 / 0 / 0                                  | no change                                |
+| GitHub views, 14 days           | 16 views, 15 unique, all on 21 Dec         | 1 / 1                                    |
+| Referrers, 14 days              | none recorded                              | no change                                |
+| Outside issues / PRs            | 0 / 0                                      | no change                                |
+| Context7                        | not indexed                                | no change                                |
+
+**Honest read**
+
+- All 15 visitors came on release day and went straight to the example files, the licence and `use-without-python.md`. Several of the paths end in `).`, which means they came from a site that turned the README's links into plain text and kept the closing bracket. Those visitors hit a 404. It looks like release-tracking sites or bots rather than people, and it left no referrer. It didn't repeat after the release.
+- Outside the release day, nothing moved.
+
+**Against the plan**
+
+- `docs/tsqlt-alternative.md`: **not written.** Slipped a week.
+- Context7: checked, tsqltap isn't indexed. `llms.txt` not drafted.
+
+**Next (28 Dec to 3 Jan)**
+
+1. Write `docs/tsqlt-alternative.md`. This is the one piece of work for tsqltap this week.
+
 ## Week 1: first check (Mon 21 Dec 2026)
 
 Two days after the baseline, so this is a first reading, not a result.

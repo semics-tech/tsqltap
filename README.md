@@ -84,6 +84,9 @@ tsqltap borrows pgTAP's style (`ok`, `is`, `results_eq`, `throws_ok`, TODO block
 tSQLt-style mocking (`fake_table`, `spy_procedure`). An existing tSQLt suite can run through an
 experimental bridge (see [Existing tests](#existing-tests)), so you can migrate one class at a time.
 
+For the same test written both ways, and when to stay with tSQLt, see
+[A tSQLt alternative](https://github.com/semics-tech/tsqltap/blob/main/docs/tsqlt-alternative.md).
+
 ## How it works
 
 - **SQL test files** (`*.test.sql`) are plain T-SQL. Assertions are procedures in a `tap` schema.
